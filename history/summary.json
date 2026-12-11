@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 136,
-    "timeDay": 194,
-    "timeWeek": 141,
-    "timeMonth": 152,
+    "time": 135,
+    "timeDay": 87,
+    "timeWeek": 128,
+    "timeMonth": 149,
     "timeYear": 127,
     "dailyMinutesDown": {}
   },
@@ -28,10 +28,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 537,
-    "timeDay": 530,
-    "timeWeek": 1123,
-    "timeMonth": 753,
+    "time": 536,
+    "timeDay": 233,
+    "timeWeek": 432,
+    "timeMonth": 733,
     "timeYear": 481,
     "dailyMinutesDown": {
       "2026-11-03": 158
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
-    "time": 209,
-    "timeDay": 233,
-    "timeWeek": 218,
-    "timeMonth": 224,
-    "timeYear": 208,
+    "time": 210,
+    "timeDay": 337,
+    "timeWeek": 238,
+    "timeMonth": 215,
+    "timeYear": 209,
     "dailyMinutesDown": {
       "2026-01-02": 38,
       "2026-09-06": 236
@@ -70,10 +70,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 83,
-    "timeDay": 134,
-    "timeWeek": 114,
-    "timeMonth": 106,
-    "timeYear": 87,
+    "timeDay": 144,
+    "timeWeek": 115,
+    "timeMonth": 107,
+    "timeYear": 88,
     "dailyMinutesDown": {
       "2026-01-02": 38
     }
@@ -89,11 +89,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 318,
-    "timeDay": 500,
-    "timeWeek": 574,
-    "timeMonth": 430,
-    "timeYear": 336,
+    "time": 319,
+    "timeDay": 325,
+    "timeWeek": 487,
+    "timeMonth": 420,
+    "timeYear": 337,
     "dailyMinutesDown": {}
   },
   {
@@ -108,9 +108,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 190,
-    "timeDay": 223,
-    "timeWeek": 194,
-    "timeMonth": 192,
+    "timeDay": 204,
+    "timeWeek": 200,
+    "timeMonth": 190,
     "timeYear": 221,
     "dailyMinutesDown": {
       "2026-07-18": 44
