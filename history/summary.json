@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 134,
-    "timeDay": 178,
-    "timeWeek": 137,
+    "timeDay": 141,
+    "timeWeek": 142,
     "timeMonth": 133,
     "timeYear": 127,
     "dailyMinutesDown": {}
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 529,
-    "timeDay": 946,
-    "timeWeek": 588,
-    "timeMonth": 658,
-    "timeYear": 486,
+    "time": 526,
+    "timeDay": 403,
+    "timeWeek": 611,
+    "timeMonth": 664,
+    "timeYear": 485,
     "dailyMinutesDown": {
       "2026-11-03": 158
     }
@@ -49,10 +49,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
     "time": 209,
-    "timeDay": 242,
-    "timeWeek": 275,
+    "timeDay": 116,
+    "timeWeek": 261,
     "timeMonth": 211,
-    "timeYear": 209,
+    "timeYear": 208,
     "dailyMinutesDown": {
       "2026-01-02": 38,
       "2026-09-06": 236
@@ -70,9 +70,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 84,
-    "timeDay": 119,
-    "timeWeek": 96,
-    "timeMonth": 113,
+    "timeDay": 63,
+    "timeWeek": 95,
+    "timeMonth": 112,
     "timeYear": 90,
     "dailyMinutesDown": {
       "2026-01-02": 38
@@ -90,10 +90,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 319,
-    "timeDay": 660,
-    "timeWeek": 339,
-    "timeMonth": 386,
-    "timeYear": 339,
+    "timeDay": 358,
+    "timeWeek": 359,
+    "timeMonth": 387,
+    "timeYear": 340,
     "dailyMinutesDown": {}
   },
   {
@@ -102,15 +102,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/sharafatkarim.github.io.ico",
     "slug": "sharafat-karim-legacy-site",
     "status": "up",
-    "uptime": "93.17%",
+    "uptime": "93.18%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 193,
-    "timeDay": 233,
-    "timeWeek": 183,
-    "timeMonth": 194,
+    "timeDay": 69,
+    "timeWeek": 175,
+    "timeMonth": 190,
     "timeYear": 225,
     "dailyMinutesDown": {
       "2026-07-18": 44
